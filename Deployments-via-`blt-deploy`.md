@@ -29,12 +29,11 @@ Configure Travis to deploy to `develop-build` automatically whenever a PR is mer
 
 To deploy to staging, run:
 ```
-TBD
+blt deploy --commit-msg "Creating release 1.0.0." --tag "1.0.0"
 ```
-This will push the artifact to the `TBD` branch, which is the target for staging.
+This will create a tag for the artifact, which can be checked out on staging and production.
 
 ### To Do
 
-- [ ] Configure a branch for this env
 - [ ] Figure out tagged deploys
 - [ ] Automate this via Travis
