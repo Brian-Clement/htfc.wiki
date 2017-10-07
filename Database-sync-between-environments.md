@@ -21,3 +21,9 @@ Syncing the databases required:
    - `drush sql-sync @htfc.local @htfcd8.dev`
 
 This syncs the local database up to the dev site in Acquia cloud.  Ultimately we'll want databases to move in the other direction, but for now this will suffice.
+
+# Sync from Test environment to local
+
+```
+drush sql-sync @htfcd8.test @htfc.local
+```
