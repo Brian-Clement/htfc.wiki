@@ -27,3 +27,9 @@ This syncs the local database up to the dev site in Acquia cloud.  Ultimately we
 ```
 drush sql-sync @htfcd8.test @htfc.local
 ```
+
+Be sure if you are syncing from remote to local that you reimport local config.
+
+```
+drush cim -y
+```
