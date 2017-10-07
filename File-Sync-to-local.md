@@ -9,3 +9,9 @@ Or in this case:
 ```
 drush rsync @htfcd8.test:%files @htfc.local:%files
 ```
+
+For private files:
+
+```
+drush rsync @htfcd8.test:%private @htfc.local:%private
+```
