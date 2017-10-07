@@ -17,6 +17,10 @@ blt deploy --commit-msg "BLT-000: Example deploy to branch" --branch "develop-bu
 
 This will create a full build artifcat in `deploy/docroot`, and deploy **that directory only** to the branch `develop-build`.  It is pushed to any remote defined in `project.yml` (i.e. GitHub and Acquia at present).
 
+### Cloud Hooks
+
+Additionally, this performs some cloud hooks that are integrated with Acquia BLT.  Notice when you perform this, visiting the dev site you will see your changes have all been imported.
+
 ### To Do
 
 Configure Travis to deploy to `develop-build` automatically whenever a PR is merged into `develop`.
